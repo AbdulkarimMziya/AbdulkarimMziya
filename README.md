@@ -35,6 +35,29 @@ Currently, I'm sharpening my **advanced iOS skills**, building portfolio-grade a
 ---
 ### 🚀 Projects
 
+<p align="center">
+   <img src="https://github.com/AbdulkarimMziya/Recruit_Reach/blob/main/docs/demo.gif?raw=true" alt="RecruitReach CLI demo" width="600"/>
+</p>
+
+#### 🤝 RecruitReach - AI Recruiter Message Generator
+A Django REST API and command-line tool that turns your resume and a job post into a short, personal LinkedIn message to the recruiter.
+
+**Key Features:**
+- **AI-Tailored Messages** - Gemini reads the resume and job post, picks the most relevant projects, and writes a connection note, InMail or follow-up
+- **Length Checking** - Every reply is measured against LinkedIn's limits and retried once if it's too long
+- **Paste-and-Go CLI** - Paste a job post straight from LinkedIn into the terminal and get the message back
+
+**Additional Features:**
+- **Agent-Ready** - `AGENTS.md` and a Claude Code skill let AI coding agents gather the details and call the CLI
+- **Tested & CI** - 60 pytest tests with the AI faked, run on every push with GitHub Actions
+- **Interactive API Docs** - Swagger UI with a file picker for trying the endpoint in the browser
+
+**Tech:** Python · Django REST Framework · Google Gemini · pytest · GitHub Actions
+
+🔗 [GitHub Repo](https://github.com/AbdulkarimMziya/Recruit_Reach)
+
+---
+
 #### 💪 DidWeights
 iOS workout tracking app built with SwiftUI and SwiftData.
 
@@ -106,37 +129,6 @@ This project demonstrates **advanced prompt engineering, agent workflows, tool o
 - Automated publishing of notes
  
 🔗 [Demo](https://tru-cs.github.io/COMP_4910/)
-
----
-
-### 🌱 Currently Working On
-
-#### 🏋️ [DidWeights](https://github.com/AbdulkarimMziya/DidWeights)
-<p align="center">
-   <img src="https://github.com/AbdulkarimMziya/AbdulkarimMziya/blob/main/images/DidWeightsPlan.gif" alt="DidWeights Demo" width="150"/> 
-</p>
-
-Currently building a native SwiftUI workout tracking app with SwiftData persistence, letting users log active workouts and build reusable workout plans.
-
-**Features in Development:**
-- Active workout sessions with set/rep/weight logging and completion tracking
-- Persisted in-progress sessions that survive app termination
-- Custom workout plan creation, loaded directly into a new active session
-
-
-
-#### 🎮 [Tic Tac Toe](https://github.com/AbdulkarimMziya/TicTacToe.git)
-<p align="center">
-   <img src="https://github.com/AbdulkarimMziya/AbdulkarimMziya/blob/main/images/tictactoe-demo3.gif" alt="TicTacToe Demo" width="150"/> 
-</p>
-
-
-Currently building a fully programmatic UIKit version of Tic Tac Toe with clean MVC architecture.
-
-**Features in Development:**
-- Player vs Player Online (server-backed multiplayer)
-- Backend service for real-time match synchronization
-- Game mode selection screen (Local / AI / Online)
 
 ---
 
